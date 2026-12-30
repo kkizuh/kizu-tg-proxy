@@ -1,0 +1,35 @@
+# Gradle / Android Studio
+.gradle/
+**/build/
+ci-output/
+local.properties
+.idea/
+*.iml
+.externalNativeBuild/
+.cxx/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Build outputs / local build infrastructure
+*.apk
+*.aab
+*.apks
+.tg-build/
+.tgws-signing/
+*.log
+
+# Personal keys, credentials and local config
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pkcs12
+*.key
+.password
+.env
+.env.*
+!.env.example
